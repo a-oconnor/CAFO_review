@@ -13,7 +13,7 @@ library(tesseract)
 #library(magick)
 
 ###
-load(".RData")
+load("RData")
 
 #### Exclusion data
 timelineV02 <- readxl::read_xlsx("datasets/timeline_V01.xlsx")
